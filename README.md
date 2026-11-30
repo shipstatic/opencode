@@ -1,6 +1,6 @@
 # ShipStatic for OpenCode
 
-Deploy static websites, landing pages, and prototypes instantly from [OpenCode](https://opencode.ai). Free, no account needed.
+Upload your HTML from [OpenCode](https://opencode.ai) and get a link to share. Free, no account needed.
 
 Ask OpenCode to put your site online, and get back a real link you can share in seconds.
 
@@ -15,7 +15,7 @@ Then just ask, in your own words:
 - "Make a one-page site for my bakery and give me a link I can share."
 - "Publish the dist folder with ShipStatic's built-in password protection."
 
-You get back a link you can share right away, and a claim link. The site stays up for 3 days, and opening the claim link keeps it for good.
+You get back a link you can share right away, and a claim link. The link works for 3 days, and opening the claim link keeps it for good.
 
 Want it private? Ask for ShipStatic's built-in password protection. Visitors have to type the password before they see anything.
 
