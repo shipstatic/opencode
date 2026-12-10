@@ -1,6 +1,6 @@
 {
   "name": "opencode-shipstatic",
-  "version": "0.1.1-beta.0",
+  "version": "0.1.1",
   "description": "Upload your HTML from OpenCode and get a link to share. Free, no account needed.",
   "keywords": [
     "opencode",
