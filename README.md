@@ -44,6 +44,8 @@ This plugin is for OpenCode 2. It is configuration only: one server and one skil
 | Surface | Reach it |
 |---------|----------|
 | **[MCP](https://mcp.shipstatic.com)** | Drop `https://mcp.shipstatic.com` into any MCP client |
+| **[ChatGPT](https://chatgpt.com/plugins/shipstatic)** | Add it from its page in ChatGPT |
+| **[Claude](https://claude.ai/directory/connectors/shipstatic)** | Connect it from its page in Claude |
 | **[CLI and SDK](https://github.com/shipstatic/ship)** | `npx @shipstatic/ship ./dist` |
 | **[VS Code](https://marketplace.visualstudio.com/items?itemName=shipstatic.ship-vscode)** | Search "ShipStatic" in the Extensions view; also on [Open VSX](https://open-vsx.org/extension/shipstatic/ship-vscode) |
 | **[Plugin](https://github.com/shipstatic/plugin)** | Install it in Cursor, Claude Code, Codex or Gemini CLI |
