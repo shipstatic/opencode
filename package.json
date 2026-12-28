@@ -1,10 +1,12 @@
 {
   "name": "opencode-shipstatic",
-  "version": "0.1.1",
-  "description": "Upload your HTML from OpenCode and get a link to share. Free, no account needed.",
+  "version": "0.1.2",
+  "description": "Upload your HTML from OpenCode and get a link to share. Artifacts for OpenCode, free, no account needed.",
   "keywords": [
     "opencode",
     "opencode-plugin",
+    "opencode-artifacts",
+    "artifacts",
     "shipstatic",
     "html",
     "html-hosting",
